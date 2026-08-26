@@ -1,0 +1,8 @@
+{
+  "name": "Remix Myon Transport \u0026 Freight Operations ERP",
+  "description": "Enterprise transport, quarry haulage, crusher accounts, wastage tracking, and customer billing ERP for Meayon Economic Contracting Co. Ltd. (شركة ميون للمقاولات المحدودة).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

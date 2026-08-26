@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+/* Custom Print Styles for Official Saudi Tax Invoices, Scale Tickets & Letterheads */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm 15mm 15mm 15mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  header,
+  aside,
+  nav,
+  #app-sidebar-navigation,
+  #main-app-header,
+  #nav-ai-assistant-btn,
+  #nav-notifications-btn,
+  #nav-lang-toggle-btn,
+  #nav-role-switcher-btn,
+  #invoice-export-share-modal-backdrop,
+  .no-print,
+  button,
+  input,
+  select {
+    display: none !important;
+  }
+
+  /* Export Print Modal Container adjustments */
+  #export-print-modal-backdrop {
+    position: static !important;
+    background: transparent !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: visible !important;
+  }
+
+  #export-print-modal-backdrop > div {
+    border: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+
+  #export-print-modal-backdrop > div > div:first-child,
+  #export-print-modal-backdrop > div > div > div:first-child {
+    display: none !important;
+  }
+
+  #export-print-preview-content {
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    background: #ffffff !important;
+    transform: none !important;
+  }
+
+  /* Page break rules for merged multi-page documents */
+  .page-break-before {
+    page-break-before: always !important;
+    break-before: page !important;
+  }
+  .page-break-after {
+    page-break-after: always !important;
+    break-after: page !important;
+  }
+  .avoid-page-break {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+  }
+
+  /* Official Containers */
+  #customer-tax-invoice-printable,
+  #public-tax-invoice-container,
+  .printable-ticket-page {
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    background: #ffffff !important;
+  }
+
+  .official-letterhead-print {
+    display: block !important;
+    border-bottom: 2px solid #0f172a !important;
+    padding-bottom: 12px !important;
+    margin-bottom: 16px !important;
+  }
+
+  .official-footer-print {
+    display: block !important;
+    border-top: 1.5px solid #cbd5e1 !important;
+    padding-top: 10px !important;
+    margin-top: 24px !important;
+  }
+}
